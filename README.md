@@ -7,7 +7,7 @@
 ![Terraform](https://img.shields.io/badge/Terraform-project--per--tenant-7B42BC?logo=terraform&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GCP-KMS%20%7C%20Audit%20Logs%20%7C%20Budgets-4285F4?logo=googlecloud&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firestore-default--deny%20rules-FFCA28?logo=firebase&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-6%20passing-4ADE80)
 
 </div>
